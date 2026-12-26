@@ -278,3 +278,16 @@ img { max-width: 100%; display: block; }
   .contact-form { padding: 22px; }
   .footer-inner { align-items: flex-start; flex-direction: column; }
 }
+.repo-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #0a9f78;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #0a9f78;
+    padding-bottom: 3px;
+}
+
+.repo-link:hover {
+    color: #08785c;
+}
