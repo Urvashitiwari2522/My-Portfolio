@@ -287,6 +287,16 @@ img { max-width: 100%; display: block; }
     border-bottom: 1px solid #0a9f78;
     padding-bottom: 3px;
 }
+/* Certificate Links Styling */
+.certificate-item h3 a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.certificate-item h3 a:hover {
+    color: #269f91;
+}
 
 .repo-link:hover {
     color: #08785c;
